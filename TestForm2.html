@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <form id ="form1">
+    <label for="txtFullName">ชื่อ-สกุล :</label>
+    <input id="txtFullName" type="text"
+    <autofocus="autofocus" placeholder="กรุณาป้อนชื่อ-สกุล" required 
+    value = "WTH" />
+    
+
+<br>
+
+    <label for="txtAddress">ที่อยู่ :</label>
+    <input id="txtAddress" type="text"
+    min="1" max="10000" step="500"
+    value="" 
+    placeholder="กรุณาป้อนที่อยู่" required />
+
+<button type="submit">บันทึก</button>
+<button type="button">ยกเลิก</button> <br><br> <br>
+
+<fieldset>
+<legend>Login เข้าสู่ระบบ</legend>
+<label for="UserName">UserName : </label>
+<input type="text" name="UserName">
+<placeholder="User Name" required autofocus /><br />
+<label for="Password">Password : </label>
+<input type="password" name="Password"
+placeholder="รหัสผ่าน" required /><br />
+<label for="PasswordAgain">UserName อีกครั้ง : </label>
+<input type="password" name="PasswordAgain">
+<placeholder="รหัสผ่านอีกครั้ง" required /><br />
+<input type="submit" name="cmdLogin" value="Login"
+<input type="button" name="cmdCancel" value="Cancel"
+</fieldset>
+
+</body>
+</html>
